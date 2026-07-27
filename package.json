@@ -1,0 +1,26 @@
+{
+  "name": "ussd-ivr_telecomapis demo",
+  "version": "1.0.0",
+  "description": "USSD/IVR and Telecom APIs Integratio Minimal USSD session demo (Africa's Talking style callback) for a hotspot/data-bundle menu",
+  "homepage": "https://github.com/Nandalily/USSD-IVR_TelecomAPIs#readme",
+  "bugs": {
+    "url": "https://github.com/Nandalily/USSD-IVR_TelecomAPIs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nandalily/USSD-IVR_TelecomAPIs.git"
+  },
+  "license": "ISC",
+  "author": "Lilian",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "simulate": "node simulate.js"
+  },
+   "dependencies": {
+    "express": "^4.19.2"
+  }
+}
+
